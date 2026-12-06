@@ -6,6 +6,7 @@
 
 | 软件 | 版本 | 文件 | 大小 | SHA256 |
 | --- | --- | --- | --- | --- |
+| Cloudflare WARP (Windows) | 2026.9.4083.0 | `cloudflare-warp/Cloudflare_WARP_2026.9.4083.0.msi` | 65.41 MB | `886A97433AFFFE0233EA61CFF18D6893EBE1586DF5A67DB5D8075385DB1E2C5E` |
 | Cloudflare WARP (Windows) | 2026.6.850.0 | `cloudflare-warp/Cloudflare_WARP_2026.6.850.0.msi` | 56.29 MB | `C8814ECE9DD91948FE4080F8D1DD08AF328D6DB98656D118F043E6B94E222A56` |
 
 ## 校验方法
